@@ -5,4 +5,10 @@ manager: Jude
 members:
 - Ezra
 - Carter
+<<<<<<< HEAD:Pumas.yaml
 - Finn
+=======
+- Finn
+- Pororo
+- Poki
+>>>>>>> ca73f2c (Add members to Panthers and pumas):pumas.yaml
