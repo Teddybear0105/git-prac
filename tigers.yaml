@@ -6,4 +6,12 @@ members:
 - Linda
 - William
 - David
+<<<<<<< HEAD
 - George
+=======
+- George
+- Tyler
+- Kim
+fetch: this
+new: branch
+>>>>>>> a80ffce (Update tigers.yaml)
